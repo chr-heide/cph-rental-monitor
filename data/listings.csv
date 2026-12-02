@@ -1,4 +1,8 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+dab_lejerbo:661-1-111,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Frøjkvej 9, 2. tv.",7500,Holstebro,,,3,73.63,5579,,5579,TRUE,Ledig,2027-02-15T00:00:00,FALSE,2026-12-02T22:11:43,,,
+dab_lejerbo:661-1-29,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Vesterbrogade 9, 2. tv.",7500,Holstebro,,,3,71.6,5428,,5428,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-02T22:11:43,,,
+dab_lejerbo:661-1-9,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Vesterbrogade 15, 1. tv.",7500,Holstebro,,,3,71.6,5428,,5428,TRUE,Ledig,2027-03-01T00:00:00,FALSE,2026-12-02T22:11:43,,,
+dab_lejerbo:703-3-5,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Rønnebærvænget 8, 1.",8464,Galten,,,4,108.75,10290,,10290,TRUE,Ledig,2027-02-15T00:00:00,FALSE,2026-12-02T22:11:43,,,
 taurus:16398,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=16398,PERFEKT DELELEJLIGHED PÅ AARHUS Ø,"Grete Løchtes Gade, Aarhus C",,aarhus c,,,3,66,11700,1000,12700,FALSE,Ledig,,FALSE,2026-12-02T20:02:06,,2026-12-02T20:02:06,
 taurus:28966,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=28966,Kvalitetslejlighed med central beliggenhed,"Boulevarden, Vejle",,vejle vejle,,,3,84,10295,800,11095,FALSE,Ledig,,FALSE,2026-12-02T20:02:06,,2026-12-02T20:02:06,
 taurus:28967,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=28967,Idéel til det unge par,"Møllehatten, Risskov",,risskov,,,2,68,9695,600,10295,FALSE,Ledig,,FALSE,2026-12-02T20:02:06,,2026-12-02T20:02:06,
