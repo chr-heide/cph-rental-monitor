@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+heimstaden:9-622-13,heimstaden,https://www.heimstaden.dk/lejebolig/agersboelparken-35-7100-vejle/,Pyramidehus,Agersbølparken 35 7100 Vejle,7100,,,,4,109,11495,,11495,TRUE,Ledig,11.495 kr./md.,FALSE,2026-12-09T17:31:53,,,
 heimstaden:9-255-13,heimstaden,https://www.heimstaden.dk/lejebolig/hoerparken-236-6000-kolding/,Rækkehus,Hørparken 236 6000 Kolding,6000,,,,4,102,11795,,11795,TRUE,Ledig,11.795 kr./md.,FALSE,2026-12-09T16:31:47,,,
 heimstaden:9-365-15,heimstaden,https://www.heimstaden.dk/lejebolig/fynsgade-6-st-tv-6700-esbjerg/,Lejlighed,"Fynsgade 6, st. tv. 6700 Esbjerg",6700,,,,2,109,7495,,7495,TRUE,Ledig,01-02-2027,FALSE,2026-12-09T16:31:47,,,
 heimstaden:9-626-3,heimstaden,https://www.heimstaden.dk/lejebolig/violinen-52-5500-middelfart/,Pyramidehus,Violinen 52 5500 Middelfart,5500,,,,4,109,13295,,13295,TRUE,Ledig,13.295 kr./md.,FALSE,2026-12-09T16:31:47,,,
