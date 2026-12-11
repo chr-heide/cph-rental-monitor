@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+norhjem:/ejendomme/viften/viften-10-st-4/,norhjem,https://norhjem.dk/ejendomme/viften/viften-10-st-4/,Lejlighed,"Viften 10, st. 4",2670,Greve,,,2,55,10200,,10200,TRUE,Ledig,2027-01-01,FALSE,2026-12-11T10:01:49,,,
 cej:6598100068eb44beab8d7894e489c0a7,cej,https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7,1-Værelses lejlighed på Nørrebro,"Sigurdsgade 27C, 2200 København N",2200,København N,55.7038373,12.5524232,1,31,8500,,8500,TRUE,Ledig,2027-01-01,FALSE,2026-12-11T09:41:43,,,
 dab_lejerbo:787-3-14,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Mosevænget 11,7700,Thisted,,,3,87.3,7245,,7245,TRUE,Ledig,2027-03-01T00:00:00,FALSE,2026-12-10T22:51:41,,,
 dab_lejerbo:787-4-4038,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Norgesvej 64,7700,Thisted,,,3,94,7603,,7603,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-10T22:51:41,,,
