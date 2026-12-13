@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+heimstaden:9-619-28,heimstaden,https://www.heimstaden.dk/lejebolig/vindinggaard-center-87-7100-vejle/,Rækkehus,Vindinggård Center 87 7100 Vejle,7100,,,,2,64,5716,,5716,TRUE,Ledig,Ledig nu,FALSE,2026-12-13T13:01:42,,,
 taurus:12951,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=12951,Skøn lejlighed på Frederiksbjerg,"Sdr. Ringgade 16, st. th., Aarhus C",2000,aarhus c,,,3,98,13795,800,14595,FALSE,Ledig,,TRUE,2026-12-11T15:09:27,2026-12-11T15:09:27,2026-12-11T15:09:27,
 taurus:28976,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=28976,Stor lejlighed ved universitetet,"Langelandsgade, Aarhus C",,aarhus c,,,4,83,12700,900,13600,FALSE,Ledig,,FALSE,2026-12-11T15:09:27,,2026-12-11T15:09:27,
 taurus:29040,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29040,Lys og rummelig,"Amperestien, Brøndby",,broendby,,,3,79,13125,950,14075,FALSE,Ledig,,FALSE,2026-12-11T15:09:27,,2026-12-11T15:09:27,
