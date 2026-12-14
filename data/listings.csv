@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+norhjem:/ejendomme/holmbladsgade/holmbladsgade-70-c-st-lejl-2/,norhjem,https://norhjem.dk/ejendomme/holmbladsgade/holmbladsgade-70-c-st-lejl-2/,Lejlighed,"Holmbladsgade 70 C, st. lejl. 2",2300,København S,,,1,50,7700,,7700,TRUE,Ledig,2027-01-01,FALSE,2026-12-14T14:21:33,,,
 heimstaden:9-309-25,heimstaden,https://www.heimstaden.dk/lejebolig/tagensvej-129-1-47-2200-koebenhavn-n/,Lejlighed,"Tagensvej 129, 1. 47 2200 København N",2200,,,,1,42,10750,,10750,TRUE,Ledig,10.750 kr./md.,FALSE,2026-12-14T14:02:02,,,
 balder:a050N00000zfG0NQAU,balder,https://www.balder.dk/lejeboliger/else-alfelts-vej-97-4-th-2300-koebenhavn-s-danmark,Lys lejlighed med 2 altaner,"Else Alfelts Vej 97, 4. th.",2300,København S,55.617374,12.569257,4,100,17800,1000,18800,FALSE,Ledig,2027-01-01,FALSE,2026-12-14T13:21:42,,,
 kereby:28943,kereby,https://kereby.dk/bolig/,2-værelses lejlighed på Amager,"Rodosvej 3, 1. th, 2300 København S",2300,,55.65052968,12.61301849,2,64,10117,,10117,TRUE,Reserveret,,FALSE,2026-12-14T13:21:42,,,
