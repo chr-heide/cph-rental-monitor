@@ -1,4 +1,8 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+dab_lejerbo:367-2-9,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Kattesundet 20, 1.",4900,Nakskov,,,2,72.85,5657,,5657,TRUE,Ledig,2027-01-15T00:00:00,FALSE,2026-12-16T15:41:44,,,
+dab_lejerbo:93-8-26,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 7, 1. mf",6705,Esbjerg Ø,,,2,49.1,3632,,3632,TRUE,Ledig,2027-02-18T00:00:00,FALSE,2026-12-16T15:41:44,,,
+edc:11810419,edc,https://www.edc.dk/leje/lejlighed/1264-koebenhavn-k/store-kongensgade-100-6-8/11810419/,Lejlighed fra EDC,"Store Kongensgade 100, 6. 8",1264,København K,,,2,45,16000,250,16250,FALSE,Ledig,,FALSE,2026-12-16T15:41:44,,2026-12-16T15:41:44,
+findbolig:288822,findbolig,https://findbolig.nu/da-dk/residence/288822,AXA - Hedelunden II,"Hedelunden 37E, 0",2670,Greve,55.60583745,12.33195685,2,39,9500,650,10150,FALSE,Ledig,2027-01-15,FALSE,2026-12-16T15:41:44,,,
 findbolig:291651,findbolig,https://findbolig.nu/da-dk/residence/291651,Dan T. Johansen ApS - Dan T. Johansen ApS (Østergade),"Østergade 23, 1 th.",4700,Næstved,55.2278960813933,11.7629803368658,3,84,7961.36,1580,9541.36,FALSE,Ledig,2027-03-15,FALSE,2026-12-16T15:32:00,,,
 taurus:17444,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=17444,Attraktiv 4'er i Brokvarteret,"Lone Kellermanns Gade, Aarhus C",,aarhus c,,,4,113,16995,800,17795,FALSE,Ledig,,FALSE,2026-12-16T15:32:00,,2026-12-16T15:32:00,
 taurus:29058,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29058,Trianglen Aarhus C,"Otto Brandenburgs Gade, Aarhus C",,aarhus c,,,3,75,12295,700,12995,FALSE,Ledig,,FALSE,2026-12-16T15:32:00,,2026-12-16T15:32:00,
@@ -65,7 +69,7 @@ taurus:29049,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29049,Hyg
 taurus:29050,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29050,Skøn og velplaceret lejlighed,"Strandlodsvej, København S",2300,koebenhavn s,,,4,107,19807,,19807,TRUE,Ledig,,FALSE,2026-12-14T17:31:49,,,
 home:/strandlodsvej-17/leje/condo/strandlodsvej-17-d-tv-2300-koebenhavn-s/sag-177P011837,home,https://home.dk/strandlodsvej-17/leje/condo/strandlodsvej-17-d-tv-2300-koebenhavn-s/sag-177P011837,Lejlighed,"Strandlodsvej 17 D, 1. tv., 2300 København S",2300,,,,2,86,17900,,17900,TRUE,Ledig,,FALSE,2026-12-14T16:24:56,,2026-12-14T16:24:56,
 home:/mutzuvej/leje/condo/mutzuvej-6h-2500-valby/sag-177P010032,home,https://home.dk/mutzuvej/leje/condo/mutzuvej-6h-2500-valby/sag-177P010032,Lejlighed,"Mutzuvej 6H, 2500 Valby",2500,,,,,29,9500,,9500,TRUE,Ledig,,FALSE,2026-12-14T16:11:38,,,
-dab_lejerbo:367-1-321,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkevænget 9A, 2. tv.",4900,Nakskov,,,5,103.15,5469,,5469,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-14T15:52:27,,,
+dab_lejerbo:367-1-321,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkevænget 9A, 2. tv.",4900,Nakskov,,,5,103.15,5469,,5469,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-14T15:52:27,,,2026-12-16T15:41:44
 dab_lejerbo:657-13-10,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Munkgårdkvarteret 239E,7400,Herning,,,1,30.18,3145,,3145,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-14T15:52:27,,,
 juli_living:3502,juli_living,https://juliliving.dk/buddinge-hovedgade-227-229-bolig/?boligID=3502,Rummelig 3 værelses,"Buddinge Hovedgade 227, st. tv.",2880,2880 Bagsværd,,,3,64,14495,,14495,TRUE,LEDIG,2027-04-01,FALSE,2026-12-14T15:52:27,,,2026-12-15T15:01:52
 edc:11810412,edc,https://www.edc.dk/leje/lejlighed/2500-valby/poul-bundgaards-vej-5-5-125/11810412/,Lejlighed fra EDC,"Poul Bundgaards Vej 5, 5. 125",2500,Valby,,,1,46,12600,,12600,TRUE,Ledig,,FALSE,2026-12-14T15:32:09,,,
@@ -185,7 +189,7 @@ grenes_rental:https://grenesrental.com/bolig/nyopfoerte-og-fuldt-moeblerede-3-va
 dab_lejerbo:663-18-27,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Kirkestræde 10, 1. th.",7500,Holstebro,,,2,62.5,5222,,5222,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-12-09T15:11:30,,,
 dab_lejerbo:663-2-12,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Holbergsvej 15, 2. th.",7500,Holstebro,,,3,65,4720,,4720,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-12-09T15:11:30,,,
 dab_lejerbo:663-24-31,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Hunsballevej 22, st. mf.",7500,Holstebro,,,3,89.8,6505,,6505,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-12-09T15:11:30,,,
-dab_lejerbo:663-4-105,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 1, 1. tv.",7500,Holstebro,,,3,75,5454,,5454,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-12-09T15:11:30,,,
+dab_lejerbo:663-4-105,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 1, 1. tv.",7500,Holstebro,,,3,75,5454,,5454,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-12-09T15:11:30,,,2026-12-16T15:41:44
 dab_lejerbo:663-4-109,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 3, st. tv.",7500,Holstebro,,,3,70,5076,,5076,TRUE,Ledig,2027-02-15T00:00:00,FALSE,2026-12-09T15:11:30,,,
 dab_lejerbo:663-5-1279,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 38, 1. th.",7500,Holstebro,,,4,86,5432,,5432,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-12-09T15:11:30,,,
 dab_lejerbo:663-5-241,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 54, st. th.",7500,Holstebro,,,3,78,5092,,5092,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-12-09T15:11:30,,,
@@ -714,22 +718,22 @@ dab_lejerbo:93-8-1417,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bo
 dab_lejerbo:93-8-1418,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkelunden 5, 3.v.",6705,Esbjerg Ø.,,,3,86,6643,,6643,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-11-25T22:51:33,,,
 dab_lejerbo:93-8-1475,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkelunden 6, 3.h.",6705,Esbjerg Ø.,,,2,73,5931,,5931,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-11-25T22:51:33,,,
 dab_lejerbo:93-8-15,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Daddellunden 10, st. th",6705,Esbjerg Ø,,,2,69.2,6124,,6124,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-11-25T22:51:33,,,
-dab_lejerbo:93-8-1693,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Daddellunden 6, St.",6705,Esbjerg Ø.,,,3,80.7,6689,,6689,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-11-25T22:51:33,,,
-dab_lejerbo:93-8-1728,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Daddellunden 16, St.",6705,Esbjerg Ø.,,,3,68.8,5940,,5940,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-11-25T22:51:33,,,
-dab_lejerbo:93-8-1754,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 3, 3.v.",6705,Esbjerg Ø.,,,3,86,6952,,6952,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-11-25T22:51:33,,,
+dab_lejerbo:93-8-1693,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Daddellunden 6, St.",6705,Esbjerg Ø.,,,3,80.7,6689,,6689,TRUE,Ledig,2027-02-18T00:00:00,FALSE,2026-11-25T22:51:33,,,
+dab_lejerbo:93-8-1728,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Daddellunden 16, St.",6705,Esbjerg Ø.,,,3,68.8,5940,,5940,TRUE,Ledig,2027-02-20T00:00:00,FALSE,2026-11-25T22:51:33,,,
+dab_lejerbo:93-8-1754,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 3, 3.v.",6705,Esbjerg Ø.,,,3,86,6952,,6952,TRUE,Ledig,2027-02-22T00:00:00,FALSE,2026-11-25T22:51:33,,,
 dab_lejerbo:93-8-1785,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 13, 1.h.",6705,Esbjerg Ø.,,,2,73,6216,,6216,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-11-25T22:51:33,,,
-dab_lejerbo:93-8-1786,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 13, 1.v.",6705,Esbjerg Ø.,,,3,86,6643,,6643,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-11-25T22:51:33,,,
+dab_lejerbo:93-8-1786,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 13, 1.v.",6705,Esbjerg Ø.,,,3,86,6643,,6643,TRUE,Ledig,2027-02-22T00:00:00,FALSE,2026-11-25T22:51:33,,,
 dab_lejerbo:40-1-304,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Østergade 7 2 Tv,4180,Sorø,,,3,119,10905,,10905,TRUE,Ledig,2027-01-15T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:40-1-309,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Vedelsgade 1 3,4180,Sorø,,,3,105,9543,,9543,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:40-18-704,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tømrerparken 4,4180,Sorø,,,2,48,3704,,3704,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:663-4-136,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 11, 1. th.",7500,Holstebro,,,3,70,5076,,5076,TRUE,Ledig,2027-01-15T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:663-4-42,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 24, 2. th.",7500,Holstebro,,,3,65,4767,,4767,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
-dab_lejerbo:663-4-443,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Niels Kjeldsens Vej 5 A,7500,Holstebro,,,1,24,2407,,2407,TRUE,Ledig,2026-11-15T00:00:00,FALSE,2026-11-25T18:59:44,,,
+dab_lejerbo:663-4-443,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Niels Kjeldsens Vej 5 A,7500,Holstebro,,,1,24,2407,,2407,TRUE,Ledig,2026-11-15T00:00:00,FALSE,2026-11-25T18:59:44,,,2026-12-16T15:41:44
 dab_lejerbo:663-5-133,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 43, 1. th.",7500,Holstebro,,,3,73,5164,,5164,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:663-5-391,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 4, 2. tv.",7500,Holstebro,,,3,71,4641,,4641,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:663-9-200,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Asagården 21, 2. tv.",7500,Holstebro,,,5,105,6360,,6360,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:731-2-22,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Rindsvej 10, 1. th.",8920,Randers Nv,,,3,68.82,5055,,5055,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
-dab_lejerbo:77-6-3045,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Hjortestien 7 2 TV,6800,Varde,,,2,80.5,5201,,5201,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-11-25T18:59:44,,,
+dab_lejerbo:77-6-3045,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Hjortestien 7 2 TV,6800,Varde,,,2,80.5,5201,,5201,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:787-1-5,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Højtoftevej 47,7700,Thisted,,,4,115,6790,,6790,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,2026-11-27T15:51:27
 dab_lejerbo:787-3-18,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Mosevænget 19,7700,Thisted,,,2,68.1,5956,,5956,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,2026-12-08T15:11:51
 dab_lejerbo:787-5-262,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Hovedgaden 42A, 2. th.",7752,Snedsted,,,3,95.9,7790,,7790,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
@@ -739,7 +743,7 @@ dab_lejerbo:815-2-57,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bol
 dab_lejerbo:815-2-59,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Solbakken 7, 2. th.",9560,Hadsund,,,2,68.29,5570,,5570,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:851-19-2,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Fælledvej 59,9493,Saltum,,,1,30,2346,,2346,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 dab_lejerbo:851-19-31,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Simonivej 35,9490,Pandrup,,,3,87,6835,,6835,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
-dab_lejerbo:851-29-135,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 25, 1.",9460,Brovst,,,3,85.7,5702,,5702,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-25T18:59:44,,,2026-12-03T15:42:13
+dab_lejerbo:851-29-135,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 25, 1.",9460,Brovst,,,3,85.7,5702,,5702,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-25T18:59:44,,,
 edc:11810327,edc,https://www.edc.dk/leje/lejlighed/2450-koebenhavn-sv/stoeberigade-15-1-th/11810327/,Lejlighed fra EDC,"Støberigade 15, 1. th",2450,København SV,,,3,103,18900,,18900,TRUE,Ledig,,FALSE,2026-11-25T18:59:44,,,
 heimstaden:9-453-43,heimstaden,https://www.heimstaden.dk/lejebolig/store-grundet-alle-38-1-th-7100-vejle/,Lejlighed,"Store Grundet Alle 38, 1. th. 7100 Vejle",7100,,,,4,124,9595,,9595,TRUE,Ledig,Ledig nu,FALSE,2026-11-25T18:59:44,,,2026-12-15T22:31:56
 home:/frederikskaj-2/leje/condo/frederikskaj-2g-th-2450-koebenhavn-sv/sag-177P011654,home,https://home.dk/frederikskaj-2/leje/condo/frederikskaj-2g-th-2450-koebenhavn-sv/sag-177P011654,Lejlighed,"Frederikskaj 2G, 3. th., 2450 København SV",2450,,,,,96,18500,,18500,TRUE,Ledig,,FALSE,2026-11-25T18:59:44,,,
@@ -778,7 +782,7 @@ heimstaden:9-673-45,heimstaden,https://www.heimstaden.dk/lejebolig/noerrelandsva
 dab_lejerbo:727-4-2,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Banegårdsparken 1, 1. 2",8300,Odder,,,2,49.3,4873,,4873,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
 dab_lejerbo:731-5-7,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Ruholmsvej 1,8382,Hinnerup,,,2,61,5682,,5682,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
 dab_lejerbo:815-2-100,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Solbakken 28, st. th.",9560,Hadsund,,,3,80,6552,,6552,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
-dab_lejerbo:93-1-167,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Gl. Vardevej 37, 2.v.",6700,Esbjerg,,,2,61,4440,,4440,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-11-24T15:41:34,,,2026-12-10T15:02:07
+dab_lejerbo:93-1-167,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Gl. Vardevej 37, 2.v.",6700,Esbjerg,,,2,61,4440,,4440,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
 dab_lejerbo:93-14-2339,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Storegade 27 A, St.",6700,Esbjerg,,,2,76,6503,,6503,TRUE,Ledig,2027-01-27T00:00:00,FALSE,2026-11-24T15:41:34,,,2026-12-15T15:01:52
 dab_lejerbo:93-15-2174,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Martsvej 42, 1.",6705,Esbjerg Ø.,,,2,70,6091,,6091,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
 dab_lejerbo:93-3-340,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Gl Vardevej 28, 2.h.",6700,Esbjerg,,,3,77,5189,,5189,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-24T15:41:34,,,
@@ -1053,7 +1057,7 @@ dab_lejerbo:93-14-2344,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-b
 dab_lejerbo:93-15-2178,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Martsvej 50, 1.",6705,Esbjerg Ø.,,,2,70,6091,,6091,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-17T15:51:34,,,
 dab_lejerbo:93-3-544,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Gl Vardevej 22, 1.h.",6700,Esbjerg,,,3,83,5558,,5558,TRUE,Ledig,2027-01-07T00:00:00,FALSE,2026-11-17T15:51:34,,,2026-11-20T15:37:16
 dab_lejerbo:93-33-98,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Præstevej 4 B,6740,Bramming,,,2,55,6941,,6941,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-17T15:51:34,,,
-dab_lejerbo:93-5-1044,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Præstebakken 13, 2.v.",6700,Esbjerg,,,3,80,4841,,4841,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-17T15:51:34,,,
+dab_lejerbo:93-5-1044,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Præstebakken 13, 2.v.",6700,Esbjerg,,,3,80,4841,,4841,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-17T15:51:34,,,2026-12-16T15:41:44
 dab_lejerbo:93-5-927,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Præstebakken 6, 2.v.h.",6700,Esbjerg,,,3,85,5420,,5420,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-11-17T15:51:34,,,
 dab_lejerbo:93-6-1272,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Tinghøjs Alle 16 D, 3.h.",6700,Esbjerg,,,2,58,4513,,4513,TRUE,Ledig,2027-01-07T00:00:00,FALSE,2026-11-17T15:51:34,,,2026-11-24T15:41:34
 heimstaden:9-261-13,heimstaden,https://www.heimstaden.dk/lejebolig/vosnaesparken-26-8541-skoedstrup/,Rækkehus,Vosnæsparken 26 8541 Skødstrup,8541,,,,5,116,11495,,11495,TRUE,Ledig,11.495 kr./md.,FALSE,2026-11-17T15:40:41,,,2026-12-11T11:31:55
@@ -1335,7 +1339,7 @@ home:/campus-aviator-studiebolig/leje/condo/jorisvej-9a-190-2300-koebenhavn-s/sa
 juli_living:3774,juli_living,https://juliliving.dk/albanigade-7-bolig/?boligID=3774,Lækker delevenlig 5-værelses på 152 kvm. i Odense C!,"Albanigade 7, 1.",5000,5000 Odense,,,5,152,14900,,14900,TRUE,RESERVERET,2027-02-01,FALSE,2026-11-09T10:11:31,,,2026-11-24T15:51:55
 home:/campus-aviator-studiebolig/leje/condo/jorisvej-5-117-2300-koebenhavn-s/sag-177P011310,home,https://home.dk/campus-aviator-studiebolig/leje/condo/jorisvej-5-117-2300-koebenhavn-s/sag-177P011310,Lejlighed,"Jorisvej 5, 2. 117, 2300 København S",2300,,,,,33,7900,,7900,TRUE,Ledig,,FALSE,2026-11-09T09:52:10,,,2026-11-18T14:39:23
 norse:032e1657-1638-4d71-91cc-ba13b917eff4,norse,https://norsepm.dk/bolig/Hestehaven32+032e165716384d7191ccba13b917eff4,Attraktivt rækkehus,Hestehaven 32,6000,Kolding,55.48114997,9.4840037,2,71,6995,970,7965,FALSE,Available,2027-02-01,FALSE,2026-11-09T09:32:12,,,
-jeudan:2154,jeudan,https://www.jeudan.dk/udlejning/bolig/koebenhavn-oe/oslo-plads-16-4-sal-2100-koebenhavn-oe-9335,Et palæ med himlen på klem.,"Oslo Plads 16, 4. sal, 2100 København Ø",2100,København Ø,55.693079999,12.585891999,,294,55000,,55000,TRUE,Ledig,,FALSE,2026-11-09T09:02:00,,,
+jeudan:2154,jeudan,https://www.jeudan.dk/udlejning/bolig/koebenhavn-oe/oslo-plads-16-4-sal-2100-koebenhavn-oe-9335,Et palæ med himlen på klem.,"Oslo Plads 16, 4. sal, 2100 København Ø",2100,København Ø,55.693079999,12.585892,,294,55000,,55000,TRUE,Ledig,,FALSE,2026-11-09T09:02:00,,,
 heimstaden:9-619-35,heimstaden,https://www.heimstaden.dk/lejebolig/vindinggaard-center-101-7100-vejle/,Rækkehus,Vindinggård Center 101 7100 Vejle,7100,,,,2,64,5000,,5000,TRUE,Ledig,Ledig nu,FALSE,2026-11-08T15:31:51,,,2026-11-09T10:31:45
 norse:be7cf87e-9ef4-4195-9859-f2d8d8da2cbe,norse,"https://norsepm.dk/bolig/GøteborgAllé7K,1.tv.+be7cf87e9ef441959859f2d8d8da2cbe",Delevenlig 3-værelses med skøn altan,"Gøteborg Allé 7 K, 1. tv.",8200,Aarhus,56.18204528,10.19300494,3,73,10500,800,11300,FALSE,Available,2026-12-01,FALSE,2026-11-08T14:41:34,,,
 norhjem:/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-3-doer-1/,norhjem,https://norhjem.dk/ejendomme/h-c-oersteds-vej/h-c-oersteds-vej-63-3-doer-1/,Lejlighed,"H. C. Ørsteds Vej 63, 3. Dør 1",1879,Frederiksberg C,,,1,41,9950,,9950,TRUE,Reserveret,2026-12-01,FALSE,2026-11-06T16:41:41,,,2026-11-21T12:01:51
@@ -2357,7 +2361,7 @@ dab_lejerbo:631-4-4,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boli
 dab_lejerbo:631-4-49,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Volmersgade 19, 1. tv.",7100,Vejle,,,2,72.04,7302,,7302,TRUE,Ledig,2026-11-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-19T15:11:51
 dab_lejerbo:631-7-95,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Chr. Hansensvej 22,7100,Vejle,,,4,108.6,9545,,9545,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-19T15:01:57
 dab_lejerbo:631-8-28,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Grejs Bakke 13C, 4. tv.",7100,Vejle,,,3,94.8,7791,,7791,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:631-8-29,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Grejs Bakke 13C, 4. th.",7100,Vejle,,,3,89.9,7957,,7957,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:631-8-29,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Grejs Bakke 13C, 4. th.",7100,Vejle,,,3,89.9,7957,,7957,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:631-9-73,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Vesterbrogade 8A, st.",7100,Vejle,,,2,83.85,7309,,7309,TRUE,Ledig,2026-11-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-10T22:51:41
 dab_lejerbo:631-9-88,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Enggade 13A, st. 2",7100,Vejle,,,2,83.16,7236,,7236,TRUE,Ledig,2026-11-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-23T15:26:59
 dab_lejerbo:653-3-119,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Bøgevænget 79,7330,Brande,,,2,43.51,4218,,4218,TRUE,Ledig,2026-10-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-27T15:26:52
@@ -2445,7 +2449,7 @@ dab_lejerbo:663-4-188,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bo
 dab_lejerbo:663-4-32,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 22, st. th.",7500,Holstebro,,,3,70,5076,,5076,TRUE,Ledig,2026-09-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-04T15:21:54
 dab_lejerbo:663-4-57,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 14, 1. tv.",7500,Holstebro,,,3,70,5076,,5076,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:663-4-93,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 8, 1. tv.",7500,Holstebro,,,3,70,5076,,5076,TRUE,Ledig,2026-10-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-09T15:41:53
-dab_lejerbo:663-4-98,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 10, st. th.",7500,Holstebro,,,4,85,6605.23,,6605.23,TRUE,Ledig,2026-07-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-10T15:02:07
+dab_lejerbo:663-4-98,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Sønderparken 10, st. th.",7500,Holstebro,,,4,85,6605.23,,6605.23,TRUE,Ledig,2026-07-15T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:663-5-1049,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 32, 1. th.",7500,Holstebro,,,2,77,5031,,5031,TRUE,Ledig,2026-07-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-17T15:51:34
 dab_lejerbo:663-5-137,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 45, st. th.",7500,Holstebro,,,3,76,4772,,4772,TRUE,Ledig,2026-10-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-22T15:02:09
 dab_lejerbo:663-5-147,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Ringparken 47, 1. th.",7500,Holstebro,,,3,73,4646,,4646,TRUE,Ledig,2026-09-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-24T15:41:34
@@ -2528,29 +2532,29 @@ dab_lejerbo:735-1-92,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bol
 dab_lejerbo:735-1-94,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tingparken 98,8950,Ørsted,,,2,67.1,5735,,5735,TRUE,Ledig,2026-10-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-16T15:41:47
 dab_lejerbo:77-1-25,dab_lejerbo,www. dabbolig.dk,,Torvegade 26 1 TV,6800,Varde,,,3,80,6016,,6016,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-11T13:51:52
 dab_lejerbo:77-1-36,dab_lejerbo,www. dabbolig.dk,,Jernbanegade 2 1 TH,6800,Varde,,,4,103,7366,,7366,TRUE,Ledig,2026-12-11T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-25T18:59:44
-dab_lejerbo:77-1-73,dab_lejerbo,www. dabbolig.dk,,"Torvegade 22, 3 th",6800,Varde,,,2,73,6362,,6362,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-1-77,dab_lejerbo,www. dabbolig.dk,,"Jernbanegade 2, 3 th",6800,Varde,,,3,96,8215,,8215,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-1-73,dab_lejerbo,www. dabbolig.dk,,"Torvegade 22, 3 th",6800,Varde,,,2,73,6362,,6362,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-1-77,dab_lejerbo,www. dabbolig.dk,,"Jernbanegade 2, 3 th",6800,Varde,,,3,96,8215,,8215,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:77-30-1117,dab_lejerbo,www.dabbolig.dk,,"Enghavevej 20 U, 1",6870,Ølgod,,,2,90,7586,,7586,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-30T15:31:53
 dab_lejerbo:77-30-1120,dab_lejerbo,www.dabbolig.dk,,"Enghavevej 20 Y, 1",6870,Ølgod,,,3,90,7988,,7988,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-15T15:01:52
-dab_lejerbo:77-30-315,dab_lejerbo,www.dabbolig.dk,,"Gartnerpassagen 2S, 2. sal",6870,Ølgod,,,2,76,5676,,5676,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-315,dab_lejerbo,www.dabbolig.dk,,"Gartnerpassagen 2S, 2. sal",6870,Ølgod,,,2,76,5676,,5676,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:77-30-324,dab_lejerbo,www.dabbolig.dk,,"Gartnerpassagen 4H, 2. sal",6870,Ølgod,,,2,78,5248,,5248,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-28T15:51:41
-dab_lejerbo:77-30-803,dab_lejerbo,www.dabbolig.dk,,Storegade 6 C. 1. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-01-27T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-805,dab_lejerbo,www.dabbolig.dk,,Storegade 6 E. 2. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-806,dab_lejerbo,www.dabbolig.dk,,Storegade 6 F. 2. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-911,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 1. L.15,6870,Ølgod,,,2,79,7511,,7511,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-914,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 1. L.18,6870,Ølgod,,,2,79,7511,,7511,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-918,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.23,6870,Ølgod,,,3,84,7984,,7984,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-919,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.24,6870,Ølgod,,,2,77,7324,,7324,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-921,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.26,6870,Ølgod,,,2,77,7324,,7324,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-30-924,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.29,6870,Ølgod,,,2,69,6561,,6561,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-803,dab_lejerbo,www.dabbolig.dk,,Storegade 6 C. 1. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-805,dab_lejerbo,www.dabbolig.dk,,Storegade 6 E. 2. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-806,dab_lejerbo,www.dabbolig.dk,,Storegade 6 F. 2. sal,6862,Tistrup,,,3,88,7125,,7125,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-911,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 1. L.15,6870,Ølgod,,,2,79,7511,,7511,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-914,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 1. L.18,6870,Ølgod,,,2,79,7511,,7511,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-918,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.23,6870,Ølgod,,,3,84,7984,,7984,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-919,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.24,6870,Ølgod,,,2,77,7324,,7324,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-921,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.26,6870,Ølgod,,,2,77,7324,,7324,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-30-924,dab_lejerbo,www.dabbolig.dk,,Nørregade 2. 2. L.29,6870,Ølgod,,,2,69,6561,,6561,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:77-31-15,dab_lejerbo,www.dabbolig.dk,,"Østerbrohus 7, 1. 8",6870,Ølgod,,,3,89,8426,,8426,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-02T15:11:28
 dab_lejerbo:77-31-2,dab_lejerbo,www.dabbolig.dk,,Østerbrohus 27,6870,Ølgod,,,3,89,8426,,8426,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-31-31,dab_lejerbo,www.dabbolig.dk,,"Østerbrohus 7, 2. 3",6870,Ølgod,,,3,89,8426,,8426,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-31-31,dab_lejerbo,www.dabbolig.dk,,"Østerbrohus 7, 2. 3",6870,Ølgod,,,3,89,8426,,8426,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:77-6-1507,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Højvangen 40,6800,Varde,,,2,62,5581,,5581,TRUE,Ledig,2027-01-07T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-25T18:59:44
-dab_lejerbo:77-6-1517,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Vardevej 41C, 1. sal",6800,Varde,,,3,75,6889,,6889,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-6-2801,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tranebærvej 26 A,6753,Agerbæk,,,2,64.5,6921,,6921,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-6-2810,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tranebærvej 26 L,6753,Agerbæk,,,2,63,6921,,6921,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:77-6-3106,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Egernvej 1 2 TH,6800,Varde,,,3,96,6061,,6061,TRUE,Ledig,2027-01-26T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-6-1517,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Vardevej 41C, 1. sal",6800,Varde,,,3,75,6889,,6889,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-6-2801,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tranebærvej 26 A,6753,Agerbæk,,,2,64.5,6921,,6921,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-6-2810,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Tranebærvej 26 L,6753,Agerbæk,,,2,63,6921,,6921,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:77-6-3106,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Egernvej 1 2 TH,6800,Varde,,,3,96,6061,,6061,TRUE,Ledig,2027-02-05T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:787-4-1523,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Frydenshøj 51,7700,Thisted,,,2,42,3839,,3839,TRUE,Ledig,2026-12-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-30T15:31:53
 dab_lejerbo:787-4-3773,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Norgesvej 34,7700,Thisted,,,3,94,7777,,7777,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:787-4-3777,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Norgesvej 42,7700,Thisted,,,3,94,7777,,7777,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
@@ -2600,7 +2604,7 @@ dab_lejerbo:851-26-18,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bo
 dab_lejerbo:851-26-7,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Skomagertorvet 4, 2.",9240,Nibe,,,2,68.75,5154,,5154,TRUE,Ledig,2026-11-15T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:851-29-121,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Vendsysselvej 4B,9460,Brovst,,,3,85,5772,,5772,TRUE,Ledig,2026-10-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-11-16T15:51:48
 dab_lejerbo:851-29-124,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Børglumvej 16C,9460,Brovst,,,2,75,5046,,5046,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:851-29-128,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 23, st.",9460,Brovst,,,3,88.1,5839,,5839,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-03T15:42:13
+dab_lejerbo:851-29-128,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 23, st.",9460,Brovst,,,3,88.1,5839,,5839,TRUE,Ledig,2027-02-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:851-29-133,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 21, 1.",9460,Brovst,,,3,91.9,6053,,6053,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-12-01T15:42:36
 dab_lejerbo:851-29-149,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Teglvænget 43, 1.",9460,Brovst,,,3,92,6059,,6059,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:851-3-55,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Revlingbakken 129, st. th.",9000,Aalborg,,,3,83.5,6291,,6291,TRUE,Ledig,2026-11-15T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-28T15:51:41
@@ -2638,8 +2642,8 @@ dab_lejerbo:93-6-1203,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-bo
 dab_lejerbo:93-8-12,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Cederlunden 13, st. tv",6705,Esbjerg Ø,,,2,70.9,6091,,6091,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-21T15:02:07
 dab_lejerbo:93-8-1356,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 4, 3.h.",6705,Esbjerg Ø.,,,2,73,6259,,6259,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:93-8-1381,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 12, 2.v.",6705,Esbjerg Ø.,,,3,102,7849,,7849,TRUE,Ledig,2026-12-01T00:00:00,FALSE,2026-10-10T23:19:48,,,2026-10-16T15:41:47
-dab_lejerbo:93-8-1395,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 16, 2.v.",6705,Esbjerg Ø.,,,3,102,7798,,7798,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-10-10T23:19:48,,,
-dab_lejerbo:93-8-1397,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 16, 3.v.",6705,Esbjerg Ø.,,,3,102,7800,,7800,TRUE,Ledig,2027-01-21T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:93-8-1395,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 16, 2.v.",6705,Esbjerg Ø.,,,3,102,7798,,7798,TRUE,Ledig,2027-02-18T00:00:00,FALSE,2026-10-10T23:19:48,,,
+dab_lejerbo:93-8-1397,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Askelunden 16, 3.v.",6705,Esbjerg Ø.,,,3,102,7800,,7800,TRUE,Ledig,2027-02-18T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:93-8-1402,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkelunden 1, 2.v.",6705,Esbjerg Ø.,,,3,86,6916,,6916,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:93-8-1409,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkelunden 3, 2.v.",6705,Esbjerg Ø.,,,3,86,6643,,6643,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-10-10T23:19:48,,,
 dab_lejerbo:93-8-1454,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Birkelunden 15, 3.h.",6705,Esbjerg Ø.,,,3,85,6908,,6908,TRUE,Ledig,2027-02-11T00:00:00,FALSE,2026-10-10T23:19:48,,,
