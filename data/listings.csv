@@ -1,4 +1,7 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+dab_lejerbo:19-32-319,dab_lejerbo,www.dabbolig.dk,,Kongeleddet 23 2 tv,4970,Rødby,,,2,62.14,4959,,4959,TRUE,Ledig,2026-12-23T00:00:00,FALSE,2026-12-16T22:51:43,,,
+dab_lejerbo:19-32-405,dab_lejerbo,www.dabbolig.dk,,Kongeleddet 26 2 tv,4970,Rødby,,,2,70.22,5786,,5786,TRUE,Ledig,2026-12-23T00:00:00,FALSE,2026-12-16T22:51:43,,,
+dab_lejerbo:37-3-7,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,Irisvej 34A,4863,Eskilstrup,,,3,81.32,7092,,7092,TRUE,Ledig,2026-12-21T00:00:00,FALSE,2026-12-16T22:51:43,,,
 dab_lejerbo:367-2-9,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Kattesundet 20, 1.",4900,Nakskov,,,2,72.85,5657,,5657,TRUE,Ledig,2027-01-15T00:00:00,FALSE,2026-12-16T15:41:44,,,
 dab_lejerbo:93-8-26,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Egelunden 7, 1. mf",6705,Esbjerg Ø,,,2,49.1,3632,,3632,TRUE,Ledig,2027-02-18T00:00:00,FALSE,2026-12-16T15:41:44,,,
 edc:11810419,edc,https://www.edc.dk/leje/lejlighed/1264-koebenhavn-k/store-kongensgade-100-6-8/11810419/,Lejlighed fra EDC,"Store Kongensgade 100, 6. 8",1264,København K,,,2,45,16000,250,16250,FALSE,Ledig,,FALSE,2026-12-16T15:41:44,,2026-12-16T15:41:44,
