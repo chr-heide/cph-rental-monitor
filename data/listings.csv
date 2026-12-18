@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+edc:11810425,edc,https://www.edc.dk/leje/lejlighed/2300-koebenhavn-s/c-f-moellers-alle-42l-1-5/11810425/,Lejlighed fra EDC,"C.F. Møllers Allé 42L, 1. 5",2300,København S,55.635201,12.577302,2,67,13500,450,13950,FALSE,Ledig,,FALSE,2026-12-18T16:02:16,,2026-12-18T16:02:16,
 dab_lejerbo:539-2-27,dab_lejerbo,https://dab-lejerbo.dk/boligsoegende/ledige-boliger,,"Stationsvej 6, 2. th.",6360,Tinglev,,,2,62.8,4845,,4845,TRUE,Ledig,2027-01-01T00:00:00,FALSE,2026-12-18T15:32:19,,,
 findbolig:67288,findbolig,https://findbolig.nu/da-dk/residence/67288,PKAE - P/S PKAE Ejendom (Godsbanen),"Godsbanen 77, 5 lejl. 7",9000,Aalborg,57.0409,9.92106,3,93,9395,350,9745,FALSE,Ledig,2027-04-01,FALSE,2026-12-18T15:32:19,,,
 heimstaden:9-499-5,heimstaden,https://www.heimstaden.dk/lejebolig/horsekaeret-9-5953-tranekaer/,Rækkehus,Horsekæret 9 5953 Tranekær,5953,,,,2,65,5200,,5200,TRUE,Ledig,01-02-2027,FALSE,2026-12-18T15:11:32,,,
