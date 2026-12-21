@@ -9,13 +9,34 @@ UA <- "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Ch
 LISTING_COLS <- c("source", "id", "url", "title", "address", "postcode", "city",
                   "rooms", "m2", "rent", "aconto", "status", "available_from", "lat", "lon")
 
+# Some hosts (Simply.com's "Checking your browser" page, HTTP 454) challenge anything that claims
+# to be a browser from a data-centre IP, but let a client through that says plainly what it is.
+# Their robots.txt allows us, so for those we identify ourselves openly instead.
+HONEST_UA <- "cph-rental-monitor/1.0 (+https://github.com/chr-heide/cph-rental-monitor; private apartment alert, max every 10 min)"
+HONEST_HOSTS <- c("hea.dk", "lejemaegleren.dk")
+# Crawl-delay from robots.txt, in seconds, per host
+CRAWL_DELAY <- c("lejemaegleren.dk" = 3)
+.last_hit <- new.env()
+
 req_get <- function(url, ...) {
-  request(url) |>
-    req_user_agent(UA) |>
-    req_headers(`Accept-Language` = "da-DK,da;q=0.9,en;q=0.8", ...) |>
-    req_timeout(40) |>
-    req_retry(max_tries = 3, backoff = ~ 5) |>
-    req_perform()
+  host <- str_remove(str_match(url, "^https?://([^/:]+)")[, 2], "^www\\.")
+  wait <- CRAWL_DELAY[host]
+  if (!is.na(wait) && !is.null(.last_hit[[host]])) {
+    left <- wait - as.numeric(difftime(Sys.time(), .last_hit[[host]], units = "secs"))
+    if (left > 0) Sys.sleep(left)
+  }
+  run <- function(ua) {
+    request(url) |>
+      req_user_agent(ua) |>
+      req_headers(`Accept-Language` = "da-DK,da;q=0.9,en;q=0.8", ...) |>
+      req_timeout(40) |>
+      req_retry(max_tries = 3, backoff = ~ 5) |>
+      req_perform()
+  }
+  on.exit(assign(host, Sys.time(), envir = .last_hit))
+  if (host %in% HONEST_HOSTS) return(run(HONEST_UA))
+  # Any other host that starts showing the same challenge gets one retry with the open identity.
+  tryCatch(run(UA), httr2_http_454 = function(e) run(HONEST_UA))
 }
 get_html <- function(url, ...) read_html(resp_body_string(req_get(url, ...)))
 get_json <- function(url, simplifyVector = TRUE, ...)
