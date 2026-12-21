@@ -1,15 +1,25 @@
-"""Dev: can CEJ be read with an honest, identifiable user agent? Two requests, 5 s apart."""
-import pathlib, urllib.request, urllib.error, time, re
-OUT = pathlib.Path("probe_out"); OUT.mkdir(exist_ok=True)
-UA = "cph-rental-monitor/1.0 (+https://github.com/chr-heide/cph-rental-monitor; private apartment alert, max every 10 min)"
-log = []
-for name, url in [("list", "https://udlejning.cej.dk/find-bolig"), ("robots", "https://udlejning.cej.dk/robots.txt")]:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json", "Accept-Language": "da-DK,da;q=0.9"})
-    try:
-        r = urllib.request.urlopen(req, timeout=30); st, t = r.status, r.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e: st, t = e.code, e.read().decode("utf-8", "replace")
-    except Exception as e: st, t = None, str(e)
-    (OUT / f"cej_{name}.txt").write_text(t[:400000])
-    log.append(f"{name} {st} {len(t)} boliger_links={len(set(re.findall(r'/boliger/[^\"<> ]+', t)))} blocked={'blockedRequest' in t or 'Too Many' in t}")
-    time.sleep(5)
-(OUT / "cej_log.txt").write_text("\n".join(log)); print("\n".join(log))
+"""Probe hea.dk and lejemaegleren.dk from a GitHub runner: status, headers and start of body per user agent."""
+import urllib.request, urllib.error, os, json, socket
+os.makedirs("probe_out", exist_ok=True)
+UAS = {"chrome": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36",
+       "honest": "cph-rental-monitor/1.0 (+https://github.com/chr-heide/cph-rental-monitor; private apartment alert)",
+       "curl": "curl/8.5.0"}
+URLS = {"hea": "https://hea.dk/lejebolig/", "lejemaegleren": "https://lejemaegleren.dk/til-leje/",
+        "hea_robots": "https://hea.dk/robots.txt", "lejem_robots": "https://lejemaegleren.dk/robots.txt"}
+out = {}
+for name, url in URLS.items():
+    host = url.split("/")[2]
+    try: out[name + "_ip"] = socket.gethostbyname(host)
+    except Exception as e: out[name + "_ip"] = str(e)
+    for u, ua in UAS.items():
+        req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "text/html,*/*", "Accept-Language": "da,en"})
+        try:
+            r = urllib.request.urlopen(req, timeout=30); code, hdr, body = r.status, dict(r.headers), r.read()
+        except urllib.error.HTTPError as e:
+            code, hdr, body = e.code, dict(e.headers), e.read()
+        except Exception as e:
+            code, hdr, body = str(e), {}, b""
+        out[f"{name}|{u}"] = {"code": code, "headers": hdr, "len": len(body)}
+        open(f"probe_out/{name}_{u}.txt", "wb").write(body[:4000])
+json.dump(out, open("probe_out/summary.json", "w"), indent=1, default=str)
+print(json.dumps({k: (v["code"] if isinstance(v, dict) else v) for k, v in out.items()}, indent=1))
