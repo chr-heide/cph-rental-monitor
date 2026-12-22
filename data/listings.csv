@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+express_housing:https://www.expresshousing.dk/lejligheder/holsteinsgade.aspx,express_housing,https://www.expresshousing.dk/lejligheder/holsteinsgade.aspx,Holsteinsgade,"Holsteinsgade 21, 1. th. 2100 København Ø",2100,,,,4,114,22000,1000,23000,FALSE,Ledig,,FALSE,2026-12-22T14:31:55,,2026-12-22T14:31:55,
 balder:a055p00001NJZ0OAAX,balder,https://www.balder.dk/lejeboliger/robert-jacobsens-vej-56-kld-59-2300-koebenhavn-s-danmark,,"Robert Jacobsens Vej 56, kld. 59",2300,København S,,,0,0,,0,,FALSE,Ledig,,FALSE,2026-12-22T14:09:02,,,
 heimstaden:9-686-79,heimstaden,https://www.heimstaden.dk/lejebolig/laehegnet-82-7190-billund/,Rækkehus,Læhegnet 82 7190 Billund,7190,,,,4,98,9895,,9895,TRUE,Ledig,Ledig nu,FALSE,2026-12-22T12:32:15,,,
 heimstaden:9-686-65,heimstaden,https://www.heimstaden.dk/lejebolig/laehegnet-66-7190-billund/,Rækkehus,Læhegnet 66 7190 Billund,7190,,,,3,91,9395,,9395,TRUE,Ledig,01-03-2027,FALSE,2026-12-22T12:02:04,,,
