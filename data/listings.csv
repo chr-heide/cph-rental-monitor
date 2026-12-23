@@ -1,4 +1,6 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+findbolig:287335,findbolig,https://findbolig.nu/da-dk/residence/287335,AXA - Den Grønne Fatning - Blok 4,"Hørkær 23, 5 3",2730,Herlev,55.71722661,12.4383268,2,78,13150,1100,14250,FALSE,Ledig,2027-04-15,FALSE,2026-12-23T15:22:04,,,
+findbolig:94932,findbolig,https://findbolig.nu/da-dk/residence/94932,AXA - Nobelholmen,"Theodore Roosevelts Vej 13, 0 2",2450,København SV,55.65874,12.55957,3,93,18000,1007.5,19007.5,FALSE,Ledig,2027-02-15,FALSE,2026-12-23T15:22:04,,,
 taurus:13680,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=13680,To altaner,"Strandlodsvej, København S",2300,koebenhavn s,,,3,103,19293,,19293,TRUE,Ledig,,FALSE,2026-12-23T14:53:51,,,
 taurus:29100,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29100,Nyt og lækkert nær metro,"Andrea Brochmanns Gade, København SV",2450,koebenhavn sv,,,3,82,17609,,17609,TRUE,Ledig,,FALSE,2026-12-23T14:53:51,,,
 taurus:29102,taurus,https://www.taurus.dk/boligudlejning/lejebolig/?id=29102,Stort og rummeligt,"Anna Johansens Gade, København SV",2450,koebenhavn sv,,,4,103,20195,,20195,TRUE,Ledig,,FALSE,2026-12-23T14:53:51,,,
