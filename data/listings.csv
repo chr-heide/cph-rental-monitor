@@ -1,4 +1,6 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+findbolig:288334,findbolig,https://findbolig.nu/da-dk/residence/288334,AXA - Kongelysvej / Urtehaven lll,"Urtehaven 45, 1 1",2640,Hedehusene,55.64512513,12.1999336,2,76,11600,950,12550,FALSE,Ledig,2027-04-01,FALSE,2026-12-23T16:02:00,,,
+findbolig:288563,findbolig,https://findbolig.nu/da-dk/residence/288563,AXA - Laxnesshus,"Halldór Laxness Vej 5, 3 mf",2300,København S,55.63590695,12.58036528,2,57,13800,700,14500,FALSE,Ledig,2027-02-15,FALSE,2026-12-23T16:02:00,,,
 findbolig:287309,findbolig,https://findbolig.nu/da-dk/residence/287309,AXA - Den Grønne Fatning - Blok 4,"Hørkær 23, 1 1",2730,Herlev,55.71722661,12.4383268,2,82,12750,1470,14220,FALSE,Ledig,2027-03-01,FALSE,2026-12-23T15:52:20,,,
 findbolig:288483,findbolig,https://findbolig.nu/da-dk/residence/288483,AXA - Nadinehus,"Doris Lessings Vej 2, 4 th",2300,København S,55.63568459,12.57629687,4,114,17100,1200,18300,FALSE,Ledig,2027-04-01,FALSE,2026-12-23T15:52:20,,,
 findbolig:287215,findbolig,https://findbolig.nu/da-dk/residence/287215,AXA - Den Grønne Fatning - Blok 1,"Hørkær 17B, 4 3",2730,Herlev,55.71816193,12.43778518,4,108,16350,1120,17470,FALSE,Ledig,2027-03-01,FALSE,2026-12-23T15:41:44,,,
