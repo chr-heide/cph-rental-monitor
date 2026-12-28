@@ -1,4 +1,5 @@
 id,source,url,title,address,postcode,city,lat,lon,rooms,m2,rent,aconto,rent_total,aconto_assumed,status,available_from,match,first_seen,alerted,detail_done,gone_at
+norhjem:/ejendomme/noerrebrogade/noerrebrogade-32-c-1-tv/,norhjem,https://norhjem.dk/ejendomme/noerrebrogade/noerrebrogade-32-c-1-tv/,Lejlighed,"Nørrebrogade 32 C, 1. tv.",2200,København N,,,3,91,17700,,17700,TRUE,Ledig,2027-02-01,FALSE,2026-12-28T13:11:30,,2026-12-28T13:11:30,
 norhjem:/ejendomme/roedovre-port/roedovre-port-21-9-doer-4/,norhjem,https://norhjem.dk/ejendomme/roedovre-port/roedovre-port-21-9-doer-4/,Lejlighed,"Rødovre Port 21, 9. dør 4.",2610,Rødovre,,,1,30,8900,,8900,TRUE,Ledig,2027-01-15,FALSE,2026-12-28T12:51:38,,,
 findbolig:288602,findbolig,https://findbolig.nu/da-dk/residence/288602,AXA - Laxnesshus,"Emma Gads Vej 8, 3 tv",2300,København S,55.63583822,12.5797706,3,91,16300,1000,17300,FALSE,Ledig,2027-01-15,FALSE,2026-12-28T11:31:55,,,
 heimstaden:9-642-36,heimstaden,https://www.heimstaden.dk/lejebolig/flaekken-36-8700-horsens/,Rækkehus,Flækken 36 8700 Horsens,8700,,,,5,114,11995,,11995,TRUE,Ledig,11.995 kr./md.,FALSE,2026-12-28T11:31:55,,,
